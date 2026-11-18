@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 540" fill="none">
+ <defs><filter id="shadow" x="-40%" y="-40%" width="200%" height="200%"><feGaussianBlur stdDeviation="15"/></filter><linearGradient id="side" x1="110" y1="140" x2="500" y2="440" gradientUnits="userSpaceOnUse"><stop stop-color="#24535c"/><stop offset="1" stop-color="#3e787b"/></linearGradient><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#8db3b0"/></pattern></defs>
+ <ellipse cx="302" cy="457" rx="177" ry="26" fill="#07101a" opacity=".15" filter="url(#shadow)"/>
+ <path d="M141 196V386M465 205V390" stroke="#557a80" stroke-dasharray="4 6"/>
+ <path d="M112 351L281 282Q295 277 308 282L494 352V374Q493 383 483 387L314 455Q302 461 289 456L122 389Q112 385 112 375Z" fill="#102637" stroke="#55717d"/>
+ <path d="M120 347L281 281Q295 275 309 281L487 347Q503 353 488 360L314 430Q301 435 289 431L121 364Q103 357 120 347Z" fill="#20414e" stroke="#54747e"/>
+ <path d="M157 347L293 292L446 348L306 405Z" fill="url(#dots)" opacity=".5"/>
+ <ellipse cx="301" cy="336" rx="48" ry="18" fill="#3e686e" stroke="#b7a679"/>
+ <path d="M253 336V364C253 374 274 382 301 382S349 374 349 364V336" fill="#1e4953" stroke="#b7a679"/>
+ <path d="M253 349C253 359 274 367 301 367S349 359 349 349M253 335C253 345 274 353 301 353S349 345 349 335" stroke="#b7a679"/>
+ <text x="360" y="400" fill="#e4e7d8" font-family="Arial,sans-serif" font-size="11" transform="rotate(-22 360 400)">MySQL / DATOS</text>
+ <path d="M112 243L281 174Q295 169 308 174L494 244V266Q493 275 483 279L314 347Q302 353 289 348L122 281Q112 277 112 267Z" fill="url(#side)" stroke="#81a79b"/>
+ <path d="M120 239L281 173Q295 167 309 173L487 239Q503 245 488 252L314 322Q301 327 289 323L121 256Q103 249 120 239Z" fill="#568d88" stroke="#81a79b"/>
+ <path d="M172 243L293 194L429 245L306 294Z" stroke="#bdd0b7" opacity=".45"/>
+ <path d="M277 225L263 231L278 237M320 239L334 245L320 251M304 230L295 246" stroke="#e5e4cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="336" y="295" fill="#e8e8d7" font-family="Arial,sans-serif" font-size="11" transform="rotate(-22 336 295)">Spring Boot / API</text>
+ <path d="M112 135L281 66Q295 61 308 66L494 136V158Q493 167 483 171L314 239Q302 245 289 240L122 173Q112 169 112 159Z" fill="#b0c4be" stroke="#8da7a7"/>
+ <path d="M120 131L281 65Q295 59 309 65L487 131Q503 137 488 144L314 214Q301 219 289 215L121 148Q103 141 120 131Z" fill="#e9ece4" stroke="#8da7a7"/>
+ <path d="M165 129L287 80Q295 77 302 80L436 130Q443 133 436 136L311 186Q304 189 297 186L165 136Q157 133 165 129Z" fill="#d0ded5" stroke="#99b7ae"/>
+ <path d="M177 130L294 83L427 133" stroke="#99b7ae"/>
+ <path d="M198 125L263 99L293 110L228 137Z" fill="#76988e"/><path d="M239 141L304 115L321 121L256 148Z" fill="#568d88"/><path d="M268 152L333 126L350 132L285 159Z" fill="#92ada4"/>
+ <path d="M304 173L370 146L389 153L322 180Z" fill="#345f63"/>
+ <text x="348" y="186" fill="#2a4e59" font-family="Arial,sans-serif" font-size="11" transform="rotate(-22 348 186)">React / INTERFAZ</text>
+ <path d="M141 158V194M465 166V203M141 267V304M465 275V312" stroke="#8aa59b" stroke-dasharray="3 5"/>
+ <circle cx="141" cy="158" r="3" fill="#c5ac78"/><circle cx="465" cy="166" r="3" fill="#c5ac78"/><circle cx="141" cy="267" r="3" fill="#c5ac78"/><circle cx="465" cy="275" r="3" fill="#c5ac78"/>
+ <g transform="translate(53 194)"><circle cx="0" cy="0" r="21" fill="#d9e3d6" stroke="#8da89e"/><text x="-7" y="4" fill="#244650" font-family="Arial,sans-serif" font-size="11">01</text><path d="M22 0H58" stroke="#7a9997"/></g>
+ <g transform="translate(547 289)"><circle cx="0" cy="0" r="21" fill="#568d88" stroke="#9ab5a3"/><text x="-8" y="4" fill="#f1efe4" font-family="Arial,sans-serif" font-size="11">02</text><path d="M-22 0H-54" stroke="#7a9997"/></g>
+ <g transform="translate(76 413)"><circle cx="0" cy="0" r="21" fill="#102637"/><text x="-8" y="4" fill="#c5ac78" font-family="Arial,sans-serif" font-size="11">03</text><path d="M22 0H77" stroke="#7a9997"/></g>
+ <g transform="translate(427 51)"><circle r="34" fill="#c5ac78"/><path d="M-12 12L12-12M-12-12H12V12" stroke="#102637" stroke-width="1.5"/></g>
+ <text x="245" y="501" font-family="monospace" font-size="8" fill="#a6c0bb" letter-spacing="2">BUILD. CONNECT. DEPLOY.</text>
+</svg>
